@@ -1,0 +1,8 @@
+# Credenziali: non caricare mai
+client_secret*.json
+token.json
+.env
+# File locali
+backup_*.json
+__pycache__/
+.venv/
